@@ -1,0 +1,9 @@
+PROMPT USAGE RULES
+1. Use the global art direction prompt as the prefix for each visual generation.
+2. Generate exactly one asset or one scene per image.
+3. Do not request collages, grids, contact sheets or multiple unrelated objects.
+4. For a 3D asset, request a real mesh only if the tool actually supports mesh export. Otherwise request a clean modelling reference image.
+5. Keep reference-image design consistent with the approved robot master sheet.
+6. Use front/side/rear/three-quarter references as separate outputs for complex models.
+7. Keep images free of labels and text unless a UI screen is explicitly requested.
+8. A concept image is not a finished rigged model, animation or Unity prefab.

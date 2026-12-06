@@ -1,0 +1,9 @@
+UNITY SPARK TASK — CREATE NEXUS INDUSTRIAL GREYBOX
+
+Inspect the existing map scene before editing. Create or adjust a playable map with an exact 150 m × 100 m footprint. Main warehouse clear height 18–24 m. Use a measured grid and add visible scale markers during development.
+
+Required zones: central warehouse, open loading apron, compact control office, compact service shed, limited mezzanine/catwalk, protected player spawn compound, protected AI spawn compound and perimeter. Maintain three connected route families: central, storage-side and office/loading-side.
+
+Keep it spacious. Do not create a cluttered maze. Do not fill empty space with crates. Start with simple greybox walls, floors, doors, stairs, cover and collision. Confirm all routes are navigable and all cover collision matches visible geometry. Add only a few deliberate cover clusters. Every strong cover position needs a counter-route.
+
+Deliver: scene changes, coordinate plan, object dimensions, collision checks, navigation check and Play Mode screenshot. Do not claim the map is complete without running it.

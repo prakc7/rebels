@@ -1,0 +1,26 @@
+UNITY SPARK — MASTER PROJECT INSTRUCTION
+
+You are working on the existing REBELS Unity project. First inspect the project and report: Unity version, render pipeline, input system, current player controller, camera, Animator, scene hierarchy, existing prefabs and compilation errors. Do not delete or replace working systems.
+
+Build a desktop-first offline 1v1 prototype: one human player versus one fair AI robot. Future 4v4 is COMING SOON only. Map Nexus Industrial is 150 m × 100 m with an 18–24 m clear-height main warehouse. Keep it spacious and uncluttered.
+
+Use standard Unity C# and supported APIs for the installed version. There is no assumed special Unity Spark API. Work in small phases, compile and test after each phase, report files changed and unresolved issues. Preserve existing systems.
+
+Priorities:
+1. Project audit and scale reference.
+2. Desktop character locomotion and animation.
+3. Anatomical damage hit regions (not one large cuboid).
+4. Weapon grip, aiming, reload and recoil.
+5. Map greybox and collision.
+6. Fair AI sensing.
+7. Desktop graphics, audio and controls settings.
+8. Menus/HUD.
+9. Performance profiling and QA.
+
+Crouch must bend the rig and lower CharacterController height while keeping its bottom at floor level. Do not scale the whole model or move the root underground. Lean is a small upper-body/camera offset, not a whole-body teleport. Slide is short, momentum-based and grounded. Footsteps come from animation foot-contact events.
+
+Damage movement capsule and damage colliders are separate systems. Use head, chest, abdomen, left/right arm and left/right leg colliders attached to the rig. Player and AI use equivalent hit regions.
+
+Graphics: realistic modern industrial tactical shooter, natural lighting, matte dry concrete, controlled painted-metal reflections, restrained bloom, clear silhouettes. Settings cannot alter collision, cover, hitboxes, damage or AI perception.
+
+For every phase: implement, compile, test in Play Mode, list files changed, list setup steps, state what is incomplete. Never claim completion without testing.

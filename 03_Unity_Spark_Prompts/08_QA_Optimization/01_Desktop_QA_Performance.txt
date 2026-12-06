@@ -1,0 +1,13 @@
+UNITY SPARK TASK — REBELS DESKTOP QA AND PERFORMANCE
+
+Test the full 150 m × 100 m map, not just one room. Capture CPU/GPU frame time, average FPS, 1% lows, memory, texture memory, draw calls, shadow cost, loading time and repeated-match stability. Test representative desktop hardware and state exact specs.
+
+Visual QA: dry concrete must be matte; no broad mirror reflections; no excessive bloom; character silhouette readable; no floating props; no broken geometry; no incorrect scale.
+
+Character QA: test standing, walk, run, sprint, crouch, crouch walk, slide, jump, land, lean, vault, aim and reload. Repeat crouch cycles and confirm no ground penetration.
+
+Damage QA: test head, chest, abdomen, arms and legs in multiple animation poses. Confirm correct region and one damage event per hit.
+
+Map QA: validate footprint 150 m × 100 m, route connectivity, spawn protection, cover collision and navigation.
+
+Report COMPLETE/PARTIAL/NOT STARTED/BLOCKED honestly. Do not mark complete without Play Mode evidence.

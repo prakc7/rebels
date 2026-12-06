@@ -1,0 +1,14 @@
+REBELS — STANDALONE ASSET / SCENE PROMPT
+TITLE: 01 Desktop Main Menu
+
+GLOBAL STYLE:
+Realistic modern industrial tactical shooter, desktop-quality 3D art, physically believable scale, restrained graphite/charcoal/steel palette with restrained REBELS red accents, natural neutral lighting, PBR materials, clean composition.
+
+TASK:
+A single 16:9 desktop PC main-menu screen for original REBELS branding. A selected full-body robot stands in a realistic industrial hangar with natural controlled lighting. Clean modern desktop navigation: Play 1v1, Robots, Loadout, Customise, Shop, Rankings, Settings, Profile. A future 4v4 tile clearly says COMING SOON. Professional readable layout, restrained graphite/red/off-white palette, no fake account stats or unreadable tiny text.
+
+OUTPUT RULE:
+Create ONE standalone image only. If the request is an isolated asset, show only that asset on a neutral studio background in a clear three-quarter view. No multi-view collage. For modelling accuracy, generate front, side, rear and three-quarter as separate images in separate requests. If actual 3D export is supported, provide a clean game-ready mesh with correct scale, topology, UVs, materials and pivot; otherwise clearly treat the output as a visual reference image.
+
+NEGATIVE REQUIREMENTS:
+No mobile UI, no collage, no fake leaderboard names or invented player statistics, no garbled text, no clutter.

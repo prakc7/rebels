@@ -1,0 +1,12 @@
+UNITY SPARK TASK — DESKTOP AUDIO SYSTEM
+
+Inspect existing audio architecture. Create an AudioMixer with exposed groups or equivalent routing for Master, Music, SFX, Footsteps, Weapons, Explosions, Abilities, Environment and UI/Alerts. Desktop settings sliders must control the correct groups and persist.
+
+Footsteps are triggered by animation foot-contact events, not a repeating timer. Select sound by surface: concrete, metal stairs, metal catwalk/grating, wood pallet, ramp, gravel, office floor, ladder, vault landing and jump landing.
+
+Starting loudness/radius rules:
+Walk 100%, 18 m; run 115%, 22 m; sprint 135%, 28 m; crouched movement 25% amplitude and 14 m; stationary lean and idle produce no footstep. Treat these as starting tuning values and calibrate in play tests.
+
+Player and AI use symmetrical hearing rules. Occlusion from walls, doors and machinery attenuates sound. AI hearing gives approximate direction and broad distance bands, not exact hidden player coordinates. Do not implement global exact-location radar.
+
+Deliver AudioMixer routing, sound event integration, settings UI binding, persistence and a test report.

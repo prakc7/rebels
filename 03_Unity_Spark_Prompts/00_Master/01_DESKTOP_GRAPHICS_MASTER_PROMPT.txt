@@ -1,0 +1,19 @@
+REBELS — DESKTOP GRAPHICS MASTER PROMPT
+
+Create a realistic, modern, premium-quality third-person tactical shooter visual identity. Use physically believable 3D proportions, real-world scale, PBR materials, natural light, controlled exposure, clear silhouettes and a clean contemporary industrial design language.
+
+DESKTOP FIRST: Compose all gameplay and UI references for 16:9 PC screens, preferably 1920×1080. Use third-person camera framing with the robot in the lower central third and enough environment visible to read the arena. No mobile touch controls in desktop scenes.
+
+MAP: Nexus Industrial is exactly 150 m × 100 m playable footprint, with an 18–24 m clear-height main warehouse, open loading apron, compact control office, compact service shed, limited mezzanine/catwalk, protected player/AI spawn compounds and three connected route families. The design must be spacious and uncluttered. Keep the centre and flank routes open. Use a few deliberate cover clusters, not rows of containers.
+
+MATERIALS: Dry concrete matte, neutral grey, roughness around 0.75–0.90 and metallic 0 as initial calibration; painted steel satin with restrained highlights; bare metal realistic but not chrome; rubber matte; glass reflections controlled; robot armour coated composite/metal, mostly matte/satin. No wet-look shine across the floor. Local damp patches only where plausible.
+
+LIGHTING: Natural daylight from skylights and large loading openings; practical industrial fixtures; realistic bounce; soft directional shadows; neutral white balance; readable shadow detail; no excessive bloom, lens flare, neon or cinematic fog.
+
+CHARACTERS: Five robots, same 1.82 m target height, same gameplay dimensions. PHANTOM: narrow angular head, two slim recessed sensors, charcoal stealth armour. BLAZE: squared head, circular/hex sensors, industrial orange and graphite. TITAN: layered face, steel-blue defender armour. SENTINEL: asymmetric optical arrangement, navy/cyan recon. MEDIC: rounded-angular head, vertical sensors, white/green support. Do not make one robot larger or give different hitbox proportions.
+
+WEAPONS: Original physical firearms with correct proportions, receiver/barrel/stock/magazine/grip/sight and mechanical detail. Separate physical models held naturally in robot hands. No palm/eye/chest lasers, no body-mounted weapons, no fantasy oversized guns.
+
+COMPOSITION: Generate one separate asset or one separate scene per image. Plain neutral studio background for isolated assets. No collages, contact sheets, split-screen, borders, labels, watermarks or extra characters unless explicitly requested. Do not add fake HUD to pure environment/asset renders. For UI screen requests only, use legible restrained original REBELS interface.
+
+QUALITY: Detailed but not noisy. Correct scale and geometry matter more than decorative detail. Reject floating objects, intersecting geometry, nonsensical architecture, incorrect weapon grip, excessive gloss, distorted anatomy, unreadable silhouettes or random text.
