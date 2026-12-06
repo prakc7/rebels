@@ -1,0 +1,14 @@
+REBELS — STANDALONE ASSET / SCENE PROMPT
+TITLE: 08 Lean Right
+
+GLOBAL STYLE:
+Realistic modern industrial tactical shooter, desktop-quality 3D art, physically believable scale, restrained graphite/charcoal/steel palette with restrained REBELS red accents, natural neutral lighting, PBR materials, clean composition.
+
+TASK:
+The approved REBELS robot leaning its upper body and weapon slightly right around the edge of waist-high cover. Correct shoulder and weapon alignment, lower body remains stable. Use the approved robot master reference; do not redesign the character. Full body visible on a simple industrial test-floor background. This is a single pose reference, not a multi-frame sheet.
+
+OUTPUT RULE:
+Create ONE standalone image only. If the request is an isolated asset, show only that asset on a neutral studio background in a clear three-quarter view. No multi-view collage. For modelling accuracy, generate front, side, rear and three-quarter as separate images in separate requests. If actual 3D export is supported, provide a clean game-ready mesh with correct scale, topology, UVs, materials and pivot; otherwise clearly treat the output as a visual reference image.
+
+NEGATIVE REQUIREMENTS:
+No collage, no contact sheet, no split-screen, no watermark, no fake logos, no random text, no unrelated objects, no exaggerated shine, no toy-like proportions.

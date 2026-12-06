@@ -1,0 +1,14 @@
+REBELS — STANDALONE ASSET / SCENE PROMPT
+TITLE: 07 Gameplay Accessibility Settings
+
+GLOBAL STYLE:
+Realistic modern industrial tactical shooter, desktop-quality 3D art, physically believable scale, restrained graphite/charcoal/steel palette with restrained REBELS red accents, natural neutral lighting, PBR materials, clean composition.
+
+TASK:
+A single 16:9 desktop gameplay/accessibility settings screen with FOV, crosshair style/colour/size, hit markers, damage numbers, subtitles, camera shake, subtitle size, contrast and UI scale.
+
+OUTPUT RULE:
+Create ONE standalone image only. If the request is an isolated asset, show only that asset on a neutral studio background in a clear three-quarter view. No multi-view collage. For modelling accuracy, generate front, side, rear and three-quarter as separate images in separate requests. If actual 3D export is supported, provide a clean game-ready mesh with correct scale, topology, UVs, materials and pivot; otherwise clearly treat the output as a visual reference image.
+
+NEGATIVE REQUIREMENTS:
+No mobile UI, no collage, no fake leaderboard names or invented player statistics, no garbled text, no clutter.

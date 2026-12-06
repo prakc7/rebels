@@ -1,0 +1,1 @@
+Ensure AI robot uses the same movement state machine, animation set, physical scale, collision and damage regions as player. AI must blend idle, walk, run, sprint, crouch, jump, land, slide, lean and weapon-ready states. No animation-only dodge that bypasses collision. Test player and AI side-by-side.
